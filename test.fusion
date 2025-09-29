@@ -1,0 +1,4 @@
+(with_ion_from_string "1 k {a:false}"
+  (|| (series_to_list (in_port))))
+=>
+[1, k, {a:false}]
